@@ -1,0 +1,3 @@
+syntax: glob
+Debug/
+OculusRoomTiny_Msvc2010.sdf
